@@ -1,0 +1,14 @@
+/* PulseGym — التقارير */
+.range { display: flex; align-items: flex-end; gap: .8rem; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: .9rem 1rem; margin-bottom: 1.1rem; box-shadow: var(--sh); }
+.range .field { margin: 0; }
+.range .field input { width: 170px; }
+.range-quick { display: flex; gap: .4rem; }
+.rep-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+.mt { margin-top: 1rem; }
+.bar-row { margin-bottom: .8rem; }
+.bar-row:last-child { margin-bottom: 0; }
+.bar-top { display: flex; justify-content: space-between; font-size: .85rem; margin-bottom: .3rem; }
+.bar-top span { color: var(--muted); font-size: .8rem; }
+.bar-track { height: 8px; background: #eef1ea; border-radius: 99px; overflow: hidden; }
+.bar-fill { height: 100%; background: linear-gradient(90deg, var(--lime-2), var(--lime)); border-radius: 99px; }
+@media (max-width: 980px) { .rep-grid { grid-template-columns: 1fr; } .range .field input { width: 100%; } }

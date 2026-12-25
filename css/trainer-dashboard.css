@@ -1,0 +1,17 @@
+/* PulseGym — لوحة المدرب */
+.tr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+
+.ses-card {
+  border: 1px solid var(--line); border-radius: 12px; padding: .8rem .9rem; margin-bottom: .6rem;
+  display: flex; align-items: center; gap: .8rem; background: #fff;
+}
+.ses-card:last-child { margin-bottom: 0; }
+.ses-when { background: var(--ink); color: #fff; border-radius: 10px; padding: .45rem .6rem; text-align: center; min-width: 66px; }
+.ses-when b { display: block; color: var(--lime); font-family: var(--display); font-size: 1.05rem; line-height: 1.1; }
+.ses-when span { font-size: .68rem; color: #9aa7b5; }
+.ses-main { flex: 1; min-width: 0; }
+.ses-main b { display: block; font-size: .93rem; }
+.ses-main span { font-size: .78rem; color: var(--muted); }
+.ses-acts { display: flex; gap: .35rem; }
+
+@media (max-width: 980px) { .tr-grid { grid-template-columns: 1fr; } }

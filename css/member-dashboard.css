@@ -1,0 +1,28 @@
+/* PulseGym — لوحة العضو */
+.dash-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 1rem; }
+.mt { margin-top: 1rem; }
+.quick { display: grid; gap: .55rem; }
+.quick a {
+  display: grid; grid-template-columns: 34px 1fr; grid-template-rows: auto auto;
+  gap: 0 .7rem; align-items: center;
+  padding: .7rem .8rem; border: 1px solid var(--line); border-radius: 12px; background: #fbfcf9;
+  transition: border-color .15s ease, background .15s ease;
+}
+.quick a:hover { border-color: var(--lime-2); background: #f5fbe6; }
+.quick i {
+  grid-row: span 2; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+  background: var(--ink); color: var(--lime); font-size: .85rem;
+}
+.quick span { font-size: .9rem; font-weight: 600; }
+.quick small { font-size: .76rem; color: var(--muted); }
+
+.next-card { display: flex; align-items: center; gap: 1rem; }
+.next-when {
+  background: var(--ink); color: #fff; border-radius: 14px; padding: .8rem 1rem; text-align: center; min-width: 96px;
+}
+.next-when b { display: block; font-family: var(--display); font-size: 1.5rem; color: var(--lime); line-height: 1; }
+.next-when span { font-size: .74rem; color: #9aa7b5; }
+.next-info h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+.next-info p { font-size: .84rem; color: var(--muted); margin: 0; }
+
+@media (max-width: 900px) { .dash-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,49 @@
+/* PulseGym — الاشتراك والدفع */
+.section-head2 { margin: 1.4rem 0 .9rem; }
+.section-head2 h2 { font-size: 1.1rem; }
+
+#currentBox { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.cur-ico {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--ink); color: var(--lime);
+}
+.cur-main h3 { font-size: 1.05rem; }
+.cur-main p { margin: 0; font-size: .84rem; color: var(--muted); }
+.cur-days { text-align: center; margin-inline-start: auto; }
+.cur-days b { display: block; font-family: var(--display); font-size: 1.5rem; }
+.cur-days span { font-size: .76rem; color: var(--muted); }
+
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
+.plan {
+  position: relative; background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  padding: 1.2rem; box-shadow: var(--sh); display: flex; flex-direction: column;
+}
+.plan.best { border-color: var(--lime-2); }
+.plan h3 { font-size: 1.05rem; }
+.plan-price { font-family: var(--display); font-size: 1.6rem; font-weight: 800; margin-top: .25rem; }
+.plan-dur { font-size: .78rem; color: var(--muted); }
+.plan-desc { font-size: .84rem; color: #4d5865; margin: .6rem 0 .8rem; min-height: 2.6em; }
+.plan .btn { margin-top: auto; }
+.plan-tag {
+  position: absolute; top: -.65rem; inset-inline-start: 1rem; background: var(--lime);
+  color: var(--lime-ink); font-size: .7rem; font-weight: 700; padding: .2rem .65rem; border-radius: 99px;
+}
+
+/* نافذة الدفع */
+.pay-sum { display: flex; gap: 1rem; flex-wrap: wrap; background: #f7f9f4; border: 1px solid var(--line); border-radius: 12px; padding: .8rem 1rem; margin-bottom: 1rem; }
+.pay-sum > div { display: flex; flex-direction: column; }
+.pay-sum b { font-size: .95rem; }
+.pay-total { margin-inline-start: auto; text-align: end; }
+.pay-total b { color: var(--ok); font-family: var(--display); font-size: 1.15rem; }
+.methods { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-bottom: .9rem; }
+.method {
+  display: flex; align-items: center; justify-content: center; gap: .4rem;
+  border: 1px solid var(--line-2); border-radius: 10px; padding: .55rem .4rem;
+  font-size: .85rem; cursor: pointer; background: #fff;
+}
+.method input { accent-color: var(--lime-2); }
+.method:has(input:checked) { border-color: var(--lime-2); background: #f5fbe6; font-weight: 600; }
+.check { display: flex; align-items: center; gap: .5rem; font-size: .84rem; color: #4d5865; }
+.check input { accent-color: var(--danger); }
+
+@media (max-width: 900px) { .plans { grid-template-columns: 1fr; } }

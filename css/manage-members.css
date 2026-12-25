@@ -1,0 +1,6 @@
+/* PulseGym — إدارة الأعضاء */
+.toolbar { display: flex; align-items: center; gap: .8rem; margin-bottom: 1rem; }
+.sum { font-size: .86rem; color: var(--muted); }
+.mem-name b { display: block; font-size: .9rem; }
+.mem-name span { font-size: .76rem; color: var(--muted); }
+.contact { font-size: .82rem; color: #46525f; direction: ltr; text-align: start; }
