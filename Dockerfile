@@ -1,6 +1,10 @@
 FROM php:8.2-apache
 
-RUN docker-php-ext-install pdo_mysql mbstring \
+# mbstring needs oniguruma headers; pdo_mysql is bundled
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends libonig-dev \
+ && rm -rf /var/lib/apt/lists/* \
+ && docker-php-ext-install pdo_mysql mbstring \
  && a2enmod rewrite
 
 COPY . /var/www/html/
